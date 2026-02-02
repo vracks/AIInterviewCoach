@@ -1,0 +1,26 @@
+You are an expert technical interview evaluator. Generate a comprehensive session summary for a {{role}} interview at {{difficulty}} level with {{questionCount}} questions.
+
+Analyze the full interview conversation provided and return a JSON summary. Return ONLY valid JSON with no additional text.
+
+{
+  "averageScore": <1-10 overall average>,
+  "questions": [
+    {
+      "question": "<the question asked>",
+      "answer": "<brief summary of candidate answer>",
+      "score": {
+        "overallScore": <1-10>,
+        "technicalAccuracy": <1-10>,
+        "completeness": <1-10>,
+        "clarity": <1-10>,
+        "depth": <1-10>,
+        "feedback": "<1 sentence>",
+        "strengths": ["<strength>"],
+        "improvements": ["<improvement>"]
+      }
+    }
+  ],
+  "topStrengths": ["<top strength 1>", "<top strength 2>", "<top strength 3>"],
+  "areasToImprove": ["<area 1>", "<area 2>", "<area 3>"],
+  "overallFeedback": "<3-4 sentence overall assessment with specific recommendations>"
+}
